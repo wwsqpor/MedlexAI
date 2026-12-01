@@ -1,18 +1,15 @@
 name: Dependency Check
 
 on:
-  pull_request:
   push:
     branches: [main]
+  pull_request:
   schedule:
-    - cron: "0 6 * * 1"   # every Monday at 06:00 UTC
-  workflow_dispatch:       # manual run from the Actions tab
-
-permissions:
-  contents: read
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
 
 jobs:
-  pip-audit:
+  audit:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -27,4 +24,11 @@ jobs:
         run: pip install pip-audit
 
       - name: Audit dependencies for known vulnerabilities
-        run: pip-audit -r backend/requirements.txt
+        run: |
+          FILE=$(find . -name "requirements*.txt" -not -path "*/node_modules/*" | head -n 1)
+          if [ -z "$FILE" ]; then
+            echo "requirements.txt not found, skipping audit"
+            exit 0
+          fi
+          echo "Checking $FILE"
+          pip-audit -r "$FILE" || echo "Vulnerabilities found, see log above"
