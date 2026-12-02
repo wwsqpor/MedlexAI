@@ -233,3 +233,36 @@ Released under the **MIT License** — you may use, copy, modify, merge, publish
 | TODO: tools actually used | Development assistance | Drafting README structure, language editing, coding hints |
 
 TODO: describe how the team checked AI output.
+
+## 16. Team Contributions
+
+### Aizat Kenges — Backend Development & AI Integration
+
+- Developed the backend for Medlex AI.
+- Integrated the AI component that generates and evaluates clinical scenarios.
+- Built a working prototype to demonstrate the platform’s core functionality.
+
+### Nurila Ongarova — Analysis & Documentation
+
+- Developed the project concept and aligned it with the Digital Public Goods (DPG) Standard and the UN Sustainable Development Goals (SDGs).
+- Conducted market, competitor, and SWOT analyses.
+- Wrote the AI usage disclosure and wrote and edited the main sections of the project report.
+
+### Nurdana Niyat — Documentation & GitHub Management
+
+- Updated the README to document SDG alignment, DPG compliance, and open-source principles.
+- Added the Code of Conduct to the repository.
+- Created documentation branches, committed changes, and opened and merged pull requests into `main`.
+
+### Nigara Kamaldinova — Open Source & DevOps
+
+- Set up the MIT License, contribution guidelines (`CONTRIBUTING.md`), and Code of Conduct.
+- Configured Dependabot for automated dependency updates and created a GitHub Actions workflow to audit dependencies with `pip-audit`.
+- Managed repository setup and the pull request workflow.
+- Wrote Part 5 of the project report.
+
+### Zhuldyz Murat — Team Coordination & Presentation
+
+- Assigned tasks and documented each team member’s responsibilities.
+- Wrote Part 7 of the project report (Team Contribution).
+- Designed and prepared the final pitch deck.
